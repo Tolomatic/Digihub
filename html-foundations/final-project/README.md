@@ -1,8 +1,6 @@
 
 # HTML Foundations Final Website
 
-**Student:** Osman
-
 ## Project Description
 
 This project is a personal technology learning portfolio
