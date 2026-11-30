@@ -1,0 +1,113 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Background, learning goals, and semantic HTML concepts">
+    <meta name="author" content="Osman">
+    <title>About | Osman HTML Foundations</title>
+</head>
+<body>
+<header>
+    <p><strong>Osman | HTML Foundations Portfolio</strong></p>
+    <nav aria-label="Main navigation">
+        <a href="index.html">Home</a> ·
+        <a href="about.html" aria-current="page">About</a> ·
+        <a href="services.html">Learning Services</a> ·
+        <a href="blog.html">Blog</a> ·
+        <a href="contact.html">Contact</a> ·
+        <a href="pages/application.html">Application</a>
+    </nav>
+</header>
+
+<main id="main-content">
+    <h1>About This Portfolio</h1>
+
+    <p>
+        My name is Osman. I am interested in computing, teaching
+        and web development. I created this practice site to
+        demonstrate the HTML skills covered in my course.
+    </p>
+
+    <section aria-labelledby="learning-goals">
+        <h2 id="learning-goals">Learning Goals</h2>
+
+        <p>
+            My main goal is to understand how a browser interprets
+            properly structured documents and how people access
+            webpages using different devices and assistive technologies.
+        </p>
+
+        <figure>
+            <img src="images/learning-process.png"
+                 width="960"
+                 height="350"
+                 alt="Three stages of learning: plan, build and validate">
+
+            <figcaption>
+                The three stages I use when working through
+                an HTML assignment.
+            </figcaption>
+        </figure>
+    </section>
+
+    <section aria-labelledby="terms-heading">
+        <h2 id="terms-heading">HTML Terms</h2>
+
+        <dl>
+            <dt>Semantic HTML</dt>
+            <dd>
+                Elements chosen for the meaning of the content
+                they contain.
+            </dd>
+
+            <dt>Alternative text</dt>
+            <dd>
+                Text that communicates the purpose of a meaningful
+                image to someone who cannot see it.
+            </dd>
+
+            <dt>Validation</dt>
+            <dd>
+                Checking markup against the rules used by
+                an HTML validator.
+            </dd>
+        </dl>
+    </section>
+
+    <section aria-labelledby="decorative-heading">
+        <h2 id="decorative-heading">Decorative Media</h2>
+
+        <p>
+            The following image only separates two sections.
+            It does not communicate information, so its
+            alternative text is empty.
+        </p>
+
+        <img src="images/decorative-rule.png"
+             alt=""
+             width="960"
+             height="45">
+    </section>
+
+    <p>
+        <a href="blog.html#study-table">
+            See the sample study timetable
+        </a>
+        or
+        <a href="pages/application.html">
+            open the application form
+        </a>.
+    </p>
+</main>
+
+<footer>
+    <p>HTML Foundations final project | Osman · 2026</p>
+    <p>
+        <a href="#main-content">Back to main content</a> ·
+        <a href="index.html">Return home</a>
+    </p>
+</footer>
+</body>
+</html>

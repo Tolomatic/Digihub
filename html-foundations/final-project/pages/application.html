@@ -1,0 +1,200 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Practice HTML application form with accessible controls and native constraints">
+    <meta name="author" content="Osman">
+    <title>Application | Osman HTML Foundations</title>
+</head>
+<body>
+<header>
+    <p><strong>Osman | HTML Foundations Portfolio</strong></p>
+    <nav aria-label="Main navigation">
+        <a href="../index.html">Home</a> ·
+        <a href="../about.html">About</a> ·
+        <a href="../services.html">Learning Services</a> ·
+        <a href="../blog.html">Blog</a> ·
+        <a href="../contact.html">Contact</a> ·
+        <a href="application.html" aria-current="page">Application</a>
+    </nav>
+</header>
+
+<main id="main-content">
+    <h1>Practice Application Form</h1>
+
+    <p>
+        This is a <strong>demonstration form</strong> for HTML
+        Foundations. It does not collect or store applications.
+        Use invented practice details rather than confidential
+        or personal information.
+    </p>
+
+    <p>
+        <a href="../index.html">
+            Back to the homepage using a parent-folder link
+        </a>.
+    </p>
+
+    <form action="application.html" method="get">
+
+        <fieldset>
+            <legend>Basic Information</legend>
+
+            <p>
+                <label for="full-name">
+                    Practice name (required)
+                </label>
+                <br>
+                <input type="text"
+                       id="full-name"
+                       name="practice-name"
+                       required
+                       minlength="2"
+                       maxlength="60"
+                       autocomplete="off">
+            </p>
+
+            <p>
+                <label for="email">
+                    Practice email (required)
+                </label>
+                <br>
+                <input type="email"
+                       id="email"
+                       name="practice-email"
+                       required
+                       autocomplete="off">
+            </p>
+
+            <p>
+                <label for="phone">
+                    Practice telephone number
+                </label>
+                <br>
+                <input type="tel"
+                       id="phone"
+                       name="practice-phone"
+                       pattern="[0-9+() .-]{7,20}"
+                       title="Use 7 to 20 digits or common telephone characters"
+                       autocomplete="off">
+            </p>
+        </fieldset>
+
+        <fieldset>
+            <legend>Learning Preferences</legend>
+
+            <p>
+                <label for="topic">
+                    Preferred study topic (required)
+                </label>
+                <br>
+
+                <select id="topic" name="topic" required>
+                    <option value="">Choose a topic</option>
+                    <option value="semantic-html">Semantic HTML</option>
+                    <option value="links-images">Links and images</option>
+                    <option value="forms">HTML forms</option>
+                </select>
+            </p>
+
+            <fieldset>
+                <legend>Preferred practice format</legend>
+
+                <p>
+                    <input type="radio"
+                           id="individual"
+                           name="format"
+                           value="individual"
+                           required>
+
+                    <label for="individual">
+                        Individual learning
+                    </label>
+                </p>
+
+                <p>
+                    <input type="radio"
+                           id="group"
+                           name="format"
+                           value="group">
+
+                    <label for="group">
+                        Group learning
+                    </label>
+                </p>
+            </fieldset>
+
+            <p>
+                <input type="checkbox"
+                       id="updates"
+                       name="sample-updates"
+                       value="yes">
+
+                <label for="updates">
+                    Include sample learning updates
+                    in the demonstration
+                </label>
+            </p>
+        </fieldset>
+
+        <fieldset>
+            <legend>Additional Information</legend>
+
+            <p>
+                <label for="message">
+                    Learning goal (required)
+                </label>
+                <br>
+
+                <textarea id="message"
+                          name="learning-goal"
+                          rows="5"
+                          cols="45"
+                          minlength="10"
+                          maxlength="500"
+                          required></textarea>
+            </p>
+
+            <p>
+                <input type="checkbox"
+                       id="acknowledge"
+                       name="acknowledge"
+                       value="yes"
+                       required>
+
+                <label for="acknowledge">
+                    I understand this is a demonstration
+                    and will not enter real private information.
+                </label>
+            </p>
+        </fieldset>
+
+        <p>
+            <button type="submit">Submit practice form</button>
+        </p>
+    </form>
+
+    <p>
+        <strong>Note:</strong> Submitting this GET form only
+        reloads this practice page with the values in its URL.
+        No application service processes the data.
+        Do not enter real personal information.
+    </p>
+
+    <p>
+        <a href="../contact.html">Go back to Contact</a>.
+    </p>
+</main>
+
+<footer>
+    <p>HTML Foundations final project | Osman · 2026</p>
+
+    <p>
+        <a href="#main-content">Back to main content</a> ·
+        <a href="../index.html">Return home</a>
+    </p>
+</footer>
+</body>
+</html>
