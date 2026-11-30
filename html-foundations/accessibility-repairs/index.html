@@ -1,0 +1,104 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="An HTML accessibility exercise demonstrating semantic headings, buttons, links, alternative text and labelled forms.">
+    <meta name="author" content="Osman">
+    <title>HTML Accessibility Repairs | Osman</title>
+</head>
+<body>
+    <header>
+        <h1>HTML Accessibility Repairs</h1>
+        <p>Using native HTML to make a webpage easier to understand and operate.</p>
+
+        <nav aria-label="Page navigation">
+            <ul>
+                <li><a href="#about">About Us</a></li>
+                <li><a href="#team">Our Team</a></li>
+                <li><a href="#services">Our Services</a></li>
+                <li><a href="#login">Login Example</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="about" aria-labelledby="about-title">
+            <h2 id="about-title">About Us</h2>
+            <p>
+                This page shows how meaningful HTML elements
+                improve accessibility.
+            </p>
+        </section>
+
+        <section id="team" aria-labelledby="team-title">
+            <h2 id="team-title">Our Team</h2>
+
+            <figure>
+                <img src="images/team.svg"
+                     alt="Illustration of three team members sitting together at a desk"
+                     width="480"
+                     height="240">
+
+                <figcaption>
+                    A simple illustration representing a working team.
+                </figcaption>
+            </figure>
+        </section>
+
+        <section id="services" aria-labelledby="services-title">
+            <h2 id="services-title">Our Services</h2>
+
+            <p>
+                We use this section to demonstrate a meaningful
+                destination link.
+            </p>
+
+            <p>
+                For further guidance, read the
+                <a href="https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Accessibility/HTML">
+                    MDN guide to accessible HTML
+                </a>.
+            </p>
+        </section>
+
+        <section id="login" aria-labelledby="login-title">
+            <h2 id="login-title">Login Example</h2>
+
+            <p>
+                This is only a control demonstration.
+                It does not sign anyone in.
+            </p>
+
+            <form>
+                <fieldset>
+                    <legend>Practice sign-in control</legend>
+
+                    <p>
+                        <label for="practice-name">Practice name</label>
+                        <input type="text"
+                               id="practice-name"
+                               name="practice_name"
+                               minlength="2"
+                               maxlength="40"
+                               autocomplete="off">
+                    </p>
+
+                    <button type="button">Login</button>
+                </fieldset>
+            </form>
+
+            <p>
+                A real login button would need a connected
+                authentication service.
+            </p>
+        </section>
+    </main>
+
+    <footer>
+        <p>HTML Foundations accessibility repair | Osman | 2026</p>
+        <p><a href="#about">Return to About Us</a></p>
+    </footer>
+</body>
+</html>
