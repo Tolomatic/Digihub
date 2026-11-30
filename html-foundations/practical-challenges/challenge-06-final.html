@@ -1,0 +1,147 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Combined HTML foundations assessment with navigation, frontend content, image and contact form.">
+  <meta name="author" content="Osman">
+  <title>Challenge 6 - Completed HTML Foundations</title>
+</head>
+<body>
+  <header id="home">
+    <h1>My Website</h1>
+    <p>Welcome to my HTML Foundations assessment.</p>
+
+    <nav aria-label="Main navigation">
+      <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section id="about">
+      <h2>About Frontend Development</h2>
+
+      <p>
+        Frontend development involves building the part
+        of an application users interact with.
+      </p>
+
+      <h3>Things frontend developers learn</h3>
+
+      <ul>
+        <li>HTML</li>
+        <li>CSS</li>
+        <li>JavaScript</li>
+      </ul>
+    </section>
+
+    <section id="projects">
+      <h2>Projects</h2>
+
+      <p>
+        I am practising documents, navigation,
+        content structure and forms.
+      </p>
+
+      <figure>
+        <img src="images/profile-illustration.svg"
+             width="240"
+             height="240"
+             alt="Illustration of a person seated at a computer">
+
+        <figcaption>
+          A locally stored illustration used
+          for this practice project.
+        </figcaption>
+      </figure>
+    </section>
+
+    <section id="contact">
+      <h2>Contact Form</h2>
+
+      <p>
+        Use made-up practice details only.
+        This form does not send messages.
+      </p>
+
+      <form action="" method="get">
+        <fieldset>
+          <legend>Your contact details</legend>
+
+          <p>
+            <label for="name">Name</label>
+            <input type="text"
+                   id="name"
+                   name="name"
+                   autocomplete="off"
+                   required
+                   minlength="2">
+          </p>
+
+          <p>
+            <label for="email">Email</label>
+            <input type="email"
+                   id="email"
+                   name="email"
+                   autocomplete="off"
+                   required>
+          </p>
+
+          <p>
+            <label for="phone">Phone (optional)</label>
+            <input type="tel"
+                   id="phone"
+                   name="phone"
+                   autocomplete="off">
+          </p>
+        </fieldset>
+
+        <fieldset>
+          <legend>Your message</legend>
+
+          <p>
+            <label for="subject">Subject</label>
+
+            <select id="subject" name="subject" required>
+              <option value="">Choose a subject</option>
+              <option value="html">HTML question</option>
+              <option value="project">Project discussion</option>
+              <option value="other">Other</option>
+            </select>
+          </p>
+
+          <p>
+            <label for="message">Message</label>
+
+            <textarea id="message"
+                      name="message"
+                      rows="5"
+                      cols="35"
+                      required
+                      minlength="10"></textarea>
+          </p>
+        </fieldset>
+
+        <button type="submit">Submit</button>
+      </form>
+
+      <p>
+        Submitting reloads this demonstration page
+        with form values in the URL.
+        Do not enter private information.
+      </p>
+    </section>
+  </main>
+
+  <footer>
+    <p>HTML Foundations assessment - Osman</p>
+    <p><a href="#home">Back to the top</a></p>
+  </footer>
+</body>
+</html>

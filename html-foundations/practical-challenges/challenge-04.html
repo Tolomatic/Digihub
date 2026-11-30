@@ -1,0 +1,74 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="A labelled HTML form using native input types and fieldsets.">
+  <meta name="author" content="Osman">
+  <title>Challenge 4 - Contact Form</title>
+</head>
+<body>
+  <header>
+    <h1>Contact Form</h1>
+  </header>
+  <main>
+    <p>This is a practice form. Do not enter private or real contact information.</p>
+
+    <form method="get">
+      <fieldset>
+        <legend>Your contact details</legend>
+
+        <p>
+          <label for="name">Name</label>
+          <input type="text" id="name" name="name"
+                 autocomplete="off" required minlength="2">
+        </p>
+
+        <p>
+          <label for="email">Email</label>
+          <input type="email" id="email" name="email"
+                 autocomplete="off" required>
+        </p>
+
+        <p>
+          <label for="phone">Phone (optional)</label>
+          <input type="tel" id="phone" name="phone"
+                 autocomplete="off">
+        </p>
+      </fieldset>
+
+      <fieldset>
+        <legend>Your message</legend>
+
+        <p>
+          <label for="subject">Subject</label>
+          <select id="subject" name="subject" required>
+            <option value="">Choose a subject</option>
+            <option value="html">HTML question</option>
+            <option value="project">Project discussion</option>
+            <option value="other">Other</option>
+          </select>
+        </p>
+
+        <p>
+          <label for="message">Message</label>
+          <textarea id="message" name="message"
+                    rows="5" cols="35"
+                    required minlength="10"></textarea>
+        </p>
+      </fieldset>
+
+      <button type="submit">Submit</button>
+    </form>
+
+    <p>
+      The form demonstrates browser validation but does not
+      send a message to a recipient.
+    </p>
+  </main>
+  <footer>
+    <p>HTML Foundations practice - Osman</p>
+  </footer>
+</body>
+</html>
