@@ -1,0 +1,118 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Student assessment results and a five-day weekly class timetable presented as accessible HTML data tables.">
+    <meta name="author" content="Osman">
+    <title>Student Results and Weekly Class Timetable</title>
+</head>
+<body>
+    <header>
+        <h1>Student Results and Class Timetable</h1>
+        <p>Two examples of using HTML tables to present related data.</p>
+    </header>
+
+    <main>
+        <section aria-labelledby="results-heading">
+            <h2 id="results-heading">Student Results</h2>
+            <table>
+                <caption>Assessment scores for three students by subject</caption>
+                <thead>
+                    <tr>
+                        <th scope="col">Student</th>
+                        <th scope="col">HTML</th>
+                        <th scope="col">CSS</th>
+                        <th scope="col">JavaScript</th>
+                        <th scope="col">Total</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <th scope="row">Ada</th>
+                        <td>82</td>
+                        <td>71</td>
+                        <td>69</td>
+                        <td>222</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">Musa</th>
+                        <td>75</td>
+                        <td>81</td>
+                        <td>74</td>
+                        <td>230</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">Grace</th>
+                        <td>91</td>
+                        <td>88</td>
+                        <td>80</td>
+                        <td>259</td>
+                    </tr>
+                </tbody>
+                <tfoot>
+                    <tr>
+                        <th scope="row">Combined totals</th>
+                        <td>248</td>
+                        <td>240</td>
+                        <td>223</td>
+                        <td>711</td>
+                    </tr>
+                </tfoot>
+            </table>
+        </section>
+
+        <section aria-labelledby="timetable-heading">
+            <h2 id="timetable-heading">Weekly Class Timetable</h2>
+            <table>
+                <caption>Example class schedule, Monday to Friday</caption>
+                <thead>
+                    <tr>
+                        <th scope="col">Day</th>
+                        <th scope="col">9:00–10:00</th>
+                        <th scope="col">10:00–11:00</th>
+                        <th scope="col">11:00–12:00</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <th scope="row">Monday</th>
+                        <td>HTML fundamentals</td>
+                        <td>Mathematics</td>
+                        <td>English</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">Tuesday</th>
+                        <td>CSS fundamentals</td>
+                        <td>Computer networks</td>
+                        <td>Study skills</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">Wednesday</th>
+                        <td>JavaScript basics</td>
+                        <td colspan="2">Web development practical (10:00–12:00)</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">Thursday</th>
+                        <td>Database concepts</td>
+                        <td>English</td>
+                        <td>Mathematics</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">Friday</th>
+                        <td>Revision</td>
+                        <td>Project presentations</td>
+                        <td>Weekly assessment</td>
+                    </tr>
+                </tbody>
+            </table>
+            <p>The Wednesday practical session lasts two time periods, so its cell uses <code>colspan="2"</code>.</p>
+        </section>
+    </main>
+
+    <footer>
+        <p>HTML Foundations table assignment — Osman</p>
+    </footer>
+</body>
+</html>
