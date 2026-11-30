@@ -1,0 +1,161 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="An HTML-only newspaper homepage demonstrating semantic news sections, articles, navigation and a most-read sidebar.">
+  <meta name="author" content="Osman">
+  <title>The Learning Ledger | News Homepage</title>
+</head>
+<body>
+  <header>
+    <h1>The Learning Ledger</h1>
+    <p>A practice newspaper homepage built with semantic HTML.</p>
+
+    <nav aria-label="Primary navigation">
+      <ul>
+        <li><a href="#top-story">Top Story</a></li>
+        <li><a href="#latest-news">Latest News</a></li>
+        <li><a href="#technology">Technology</a></li>
+        <li><a href="#sports">Sports</a></li>
+        <li><a href="#most-read">Most Read</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main-content">
+    <p>
+      <em>All stories on this page are illustrative examples
+      for an HTML assignment, not verified news reports.</em>
+    </p>
+
+    <section id="top-story" aria-labelledby="top-story-heading">
+      <h2 id="top-story-heading">Top Story</h2>
+
+      <article>
+        <h3>Students Explore Practical Web Development</h3>
+
+        <p>
+          <strong>Education:</strong> A fictional student workshop
+          introduces HTML document structure and accessible navigation.
+        </p>
+
+        <p>
+          Participants practise writing meaningful headings,
+          paragraphs and links before checking their pages
+          in a browser.
+        </p>
+
+        <p>
+          <a href="#technology">Read related technology stories</a>
+        </p>
+      </article>
+    </section>
+
+    <section id="latest-news" aria-labelledby="latest-heading">
+      <h2 id="latest-heading">Latest News</h2>
+
+      <article id="library-story">
+        <h3>Community Library Plans a Reading Week</h3>
+        <p>
+          A sample community announcement describes reading sessions
+          and opportunities for young learners.
+        </p>
+      </article>
+
+      <article id="school-story">
+        <h3>School Club Shares Its Learning Projects</h3>
+        <p>
+          In this example report, students present small projects
+          and discuss the skills they developed.
+        </p>
+      </article>
+    </section>
+
+    <section id="technology" aria-labelledby="technology-heading">
+      <h2 id="technology-heading">Technology</h2>
+
+      <article id="html-story">
+        <h3>Why Semantic HTML Matters</h3>
+        <p>
+          Elements such as <code>&lt;main&gt;</code>,
+          <code>&lt;article&gt;</code> and
+          <code>&lt;nav&gt;</code> help explain the
+          purpose of webpage content.
+        </p>
+      </article>
+
+      <article id="accessibility-story">
+        <h3>Accessible Forms Begin With Clear Labels</h3>
+        <p>
+          Native labels and form controls make it easier
+          to understand and complete online forms.
+        </p>
+      </article>
+    </section>
+
+    <section id="sports" aria-labelledby="sports-heading">
+      <h2 id="sports-heading">Sports</h2>
+
+      <article id="football-story">
+        <h3>Practice Football Tournament Brings Teams Together</h3>
+        <p>
+          A fictional sports report describes teamwork,
+          preparation and friendly competition.
+        </p>
+      </article>
+
+      <article id="athletics-story">
+        <h3>Young Athletes Prepare for a School Sports Day</h3>
+        <p>
+          This example story highlights training and
+          participation in school athletics.
+        </p>
+      </article>
+    </section>
+
+    <aside id="most-read" aria-labelledby="most-read-heading">
+      <h2 id="most-read-heading">Most-Read Stories</h2>
+      <p>Example ranking for this demonstration page.</p>
+
+      <ol>
+        <li>
+          <a href="#html-story">Why Semantic HTML Matters</a>
+        </li>
+        <li>
+          <a href="#football-story">
+            Practice Football Tournament Brings Teams Together
+          </a>
+        </li>
+        <li>
+          <a href="#library-story">
+            Community Library Plans a Reading Week
+          </a>
+        </li>
+      </ol>
+    </aside>
+  </main>
+
+  <footer>
+    <h2>Contact the Newsroom</h2>
+
+    <address>
+      Demonstration email:
+      <a href="mailto:newsroom@example.com">
+        newsroom@example.com
+      </a>
+      (example address only; not monitored).
+    </address>
+
+    <p>
+      &copy; 2026 The Learning Ledger.
+      HTML Foundations demonstration by Osman.
+    </p>
+
+    <p>
+      <a href="#main-content">Back to main content</a>
+    </p>
+  </footer>
+</body>
+</html>
