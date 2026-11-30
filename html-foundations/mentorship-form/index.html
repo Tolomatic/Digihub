@@ -1,0 +1,246 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="HTML-only practice mentorship application form with accessible labels and native validation.">
+    <meta name="author" content="Osman">
+    <title>Mentorship Application | HTML Foundations</title>
+</head>
+<body>
+    <header>
+        <h1>Mentorship Application</h1>
+        <p>Complete the form below to express your interest in joining the mentorship programme.</p>
+    </header>
+
+    <main>
+        <section aria-labelledby="form-heading">
+            <h2 id="form-heading">Application Form</h2>
+
+            <!--
+                Form method: POST is chosen so form values are not placed in the URL.
+                Form action: index.html is the demonstration destination.
+                No server processes this form; it is not a live application service.
+            -->
+            <form action="index.html" method="post">
+                <fieldset>
+                    <legend>Personal Information</legend>
+
+                    <p>
+                        <label for="full-name">Full name (required)</label>
+                        <input type="text"
+                               id="full-name"
+                               name="full_name"
+                               minlength="2"
+                               maxlength="80"
+                               autocomplete="off"
+                               required>
+                    </p>
+
+                    <p>
+                        <label for="email">Email address (required)</label>
+                        <input type="email"
+                               id="email"
+                               name="email"
+                               maxlength="120"
+                               autocomplete="off"
+                               required>
+                    </p>
+
+                    <p>
+                        <label for="phone">Phone number (required)</label>
+                        <input type="tel"
+                               id="phone"
+                               name="phone"
+                               minlength="7"
+                               maxlength="20"
+                               autocomplete="off"
+                               required>
+                    </p>
+
+                    <p>
+                        <label for="dob">Date of birth (required)</label>
+                        <input type="date"
+                               id="dob"
+                               name="date_of_birth"
+                               min="1900-01-01"
+                               max="2026-11-30"
+                               required>
+                    </p>
+
+                    <fieldset>
+                        <legend>Gender (required)</legend>
+
+                        <p>
+                            <input type="radio"
+                                   id="gender-female"
+                                   name="gender"
+                                   value="female"
+                                   required>
+                            <label for="gender-female">Female</label>
+                        </p>
+
+                        <p>
+                            <input type="radio"
+                                   id="gender-male"
+                                   name="gender"
+                                   value="male">
+                            <label for="gender-male">Male</label>
+                        </p>
+
+                        <p>
+                            <input type="radio"
+                                   id="gender-self-describe"
+                                   name="gender"
+                                   value="self_describe">
+                            <label for="gender-self-describe">Another description</label>
+                        </p>
+
+                        <p>
+                            <input type="radio"
+                                   id="gender-no-answer"
+                                   name="gender"
+                                   value="prefer_not_to_say">
+                            <label for="gender-no-answer">Prefer not to say</label>
+                        </p>
+                    </fieldset>
+                </fieldset>
+
+                <fieldset>
+                    <legend>Development Information</legend>
+
+                    <p>
+                        <label for="experience">Current experience level (required)</label>
+                        <select id="experience"
+                                name="experience_level"
+                                required>
+                            <option value="">Select your level</option>
+                            <option value="beginner">Beginner</option>
+                            <option value="intermediate">Intermediate</option>
+                            <option value="advanced">Advanced</option>
+                        </select>
+                    </p>
+
+                    <fieldset>
+                        <legend>Areas of interest (choose at least one)</legend>
+
+                        <p>
+                            <input type="checkbox"
+                                   id="interest-html"
+                                   name="interests"
+                                   value="html">
+                            <label for="interest-html">HTML</label>
+                        </p>
+
+                        <p>
+                            <input type="checkbox"
+                                   id="interest-css"
+                                   name="interests"
+                                   value="css">
+                            <label for="interest-css">CSS</label>
+                        </p>
+
+                        <p>
+                            <input type="checkbox"
+                                   id="interest-javascript"
+                                   name="interests"
+                                   value="javascript">
+                            <label for="interest-javascript">JavaScript</label>
+                        </p>
+                    </fieldset>
+
+                    <p>
+                        <label for="track">Preferred learning track (required)</label>
+                        <select id="track"
+                                name="learning_track"
+                                required>
+                            <option value="">Choose a track</option>
+                            <option value="frontend">Frontend development</option>
+                            <option value="backend">Backend development</option>
+                            <option value="fullstack">Full-stack development</option>
+                        </select>
+                    </p>
+
+                    <p>
+                        <label for="github">GitHub profile URL (optional)</label>
+                        <input type="url"
+                               id="github"
+                               name="github_url"
+                               maxlength="200"
+                               autocomplete="off">
+                    </p>
+
+                    <p>
+                        <label for="motivation">Why do you want to join? (required)</label>
+                        <textarea id="motivation"
+                                  name="motivation"
+                                  rows="5"
+                                  cols="45"
+                                  minlength="20"
+                                  maxlength="1000"
+                                  required></textarea>
+                    </p>
+                </fieldset>
+
+                <fieldset>
+                    <legend>Availability and Agreement</legend>
+
+                    <fieldset>
+                        <legend>Availability (required)</legend>
+
+                        <p>
+                            <input type="radio"
+                                   id="weekday"
+                                   name="availability"
+                                   value="weekdays"
+                                   required>
+                            <label for="weekday">Weekdays</label>
+                        </p>
+
+                        <p>
+                            <input type="radio"
+                                   id="weekend"
+                                   name="availability"
+                                   value="weekends">
+                            <label for="weekend">Weekends</label>
+                        </p>
+
+                        <p>
+                            <input type="radio"
+                                   id="flexible"
+                                   name="availability"
+                                   value="flexible">
+                            <label for="flexible">Flexible</label>
+                        </p>
+                    </fieldset>
+
+                    <p>
+                        <input type="checkbox"
+                               id="agreement"
+                               name="rules_agreement"
+                               value="agreed"
+                               required>
+                        <label for="agreement">
+                            I agree to follow the mentorship rules (required).
+                        </label>
+                    </p>
+                </fieldset>
+
+                <p>
+                    This is a sample application form. Submissions are not currently being processed.
+                    Please do not enter real personal information.
+                </p>
+
+                <p>
+                    <button type="submit">Submit Application</button>
+                </p>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>HTML Foundations mentorship form | Osman | 2026</p>
+    </footer>
+</body>
+</html>
