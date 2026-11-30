@@ -3,7 +3,7 @@
 Files:
 - `index.html`: complete HTML-only accessible repair demonstration
 - `images/team.svg`: original local illustration for the meaningful image example
-- `COMPARISON-AND-REFLECTION.md`: original-versus-repaired comparison, user impacts, and reflection draft
+- `assignment details.docx`: showing printscreens and explain, what I learned during the assignment 
 
 MDN exercises to complete: https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Accessibility/Test_your_skills/HTML
 
